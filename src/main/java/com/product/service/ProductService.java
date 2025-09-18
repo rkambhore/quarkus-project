@@ -161,7 +161,7 @@ public class ProductService {
     @Path("/update/{productId}")
     @Consumes(MediaType.APPLICATION_JSON)
     @Produces(MediaType.APPLICATION_JSON)
-    public Uni<Response> updateProduct(@PathParam("productId") Long productId, Product updateProduct) 
+    public Uni<Response> updateProduct(@PathParam("productId") Long productId, @Valid Product updateProduct) 
     {
 //    	return Panache.withTransaction(() ->
 //        Product.findById(productId)
